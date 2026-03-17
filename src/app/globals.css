@@ -1,1 +1,209 @@
 @import "tailwindcss";
+
+:root {
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-playfair: "Playfair Display", serif;
+  --font-open-sans: "Open Sans", sans-serif;
+  --color-primary: #c8a44a;
+  --color-primary-dark: #a8841a;
+  --color-primary-light: #e8c46a;
+  --color-dark: #0a0a0a;
+  --color-dark-2: #111111;
+  --color-dark-3: #1a1a1a;
+  --color-dark-4: #222222;
+  --color-gray: #888888;
+  --color-light-gray: #f5f5f5;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-open-sans);
+  background-color: var(--color-dark);
+  color: #e5e5e5;
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-montserrat);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Gold gradient text */
+.text-gold {
+  color: var(--color-primary);
+}
+
+.text-gradient-gold {
+  background: linear-gradient(135deg, #c8a44a 0%, #e8c46a 50%, #c8a44a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Section divider gold */
+.section-divider {
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #c8a44a, #e8c46a);
+  border-radius: 2px;
+}
+
+.section-divider-center {
+  margin: 0 auto;
+}
+
+/* Gold button */
+.btn-gold {
+  display: inline-block;
+  background: linear-gradient(135deg, #c8a44a 0%, #e8c46a 50%, #c8a44a 100%);
+  color: #0a0a0a;
+  font-family: var(--font-montserrat);
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 14px 36px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(200, 164, 74, 0.3);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(200, 164, 74, 0.5);
+  background: linear-gradient(135deg, #e8c46a 0%, #c8a44a 50%, #e8c46a 100%);
+}
+
+.btn-outline-gold {
+  display: inline-block;
+  border: 2px solid var(--color-primary);
+  color: var(--color-primary);
+  font-family: var(--font-montserrat);
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 12px 34px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-outline-gold:hover {
+  background: var(--color-primary);
+  color: #0a0a0a;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(200, 164, 74, 0.4);
+}
+
+/* Card styles */
+.card-dark {
+  background: var(--color-dark-3);
+  border: 1px solid rgba(200, 164, 74, 0.15);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.card-dark:hover {
+  border-color: rgba(200, 164, 74, 0.5);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(200, 164, 74, 0.1);
+  transform: translateY(-4px);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #111;
+}
+::-webkit-scrollbar-thumb {
+  background: #c8a44a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e8c46a;
+}
+
+/* Carousel */
+.carousel-wrapper {
+  overflow: hidden;
+  position: relative;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+/* Gold underline link */
+a.gold-link {
+  color: var(--color-primary);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s;
+}
+
+a.gold-link:hover {
+  border-bottom-color: var(--color-primary);
+}
+
+/* FAQ accordion */
+.faq-item {
+  border-bottom: 1px solid rgba(200, 164, 74, 0.2);
+}
+
+.faq-question {
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Service card image overlay */
+.service-card-img {
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card-img img {
+  transition: transform 0.5s ease;
+}
+
+.service-card-img:hover img {
+  transform: scale(1.08);
+}
+
+/* NAP icon */
+.nap-icon {
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+/* Star rating */
+.stars {
+  color: var(--color-primary);
+  letter-spacing: 2px;
+}
